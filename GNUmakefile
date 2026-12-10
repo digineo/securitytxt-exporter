@@ -1,4 +1,4 @@
-GOLANGCI_LINT = github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.14.0
+GOLANGCI_LINT = github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0
 GOTESTSUM     = gotest.tools/gotestsum@v1.13.0
 
 
