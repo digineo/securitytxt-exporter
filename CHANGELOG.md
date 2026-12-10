@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-10
+
 ### Changed
 
 - Build with Go 1.27.5 and update all dependencies.
@@ -27,5 +29,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Release archives, `.deb`/`.rpm` packages with a hardened systemd unit, and
   multi-arch images on `ghcr.io/digineo/securitytxt-exporter`.
 
-[Unreleased]: https://github.com/digineo/securitytxt-exporter/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/digineo/securitytxt-exporter/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/digineo/securitytxt-exporter/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/digineo/securitytxt-exporter/releases/tag/v0.1.0
